@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.27.0](https://github.com/CryptoWizardTeam/ai-chatbot-2/compare/v1.26.0...v1.27.0) (2026-03-14)
+
+
+### Features
+
+* add DISABLE_EMAIL_SIGN_UP to control email and OAuth signups separately ([#331](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/331)) ([09f70e5](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/09f70e5edbdbefba9ed266f016a1475bf8ba24d8))
+* add norwegian translation ([#341](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/341)) ([e7eeb9a](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/e7eeb9abcf4b7b7cc898263116a650ccb46aa873))
+* cache MCP tool info in DB for lazy connection architecture ([#369](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/369)) ([da0f17e](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/da0f17e0f10e579f7f44a8a2062213f4945e7604))
+* **i18n:** add translations for tool-related components ([#367](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/367)) ([91b0941](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/91b0941ec2bfa22a87cba5d77927ecec5493724e))
+
+
+### Bug Fixes
+
+* align chat messages with prompt input ([#366](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/366)) ([8828d6a](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/8828d6a3b1b5d51c96317dd1c97dd8ffa35cd34a))
+* blur prompt-input after submit to collapse mobile keyboard ([#337](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/337)) ([0f8e55e](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/0f8e55e0ab645d1f9df7fa5aa7f6ccaab31fa201))
+* enter ([ea666d4](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/ea666d4fff2ec9ddac95e4c2ee2c9ec824b765e9))
+* **mcp:** improve 401 detection for OAuth flow trigger ([#362](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/362)) ([f185a24](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/f185a24671cf13ec1366eb7818379638305afa61))
+* preserve whitespace in chat input during editing ([#361](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/361)) ([ded5a4a](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/ded5a4a37c9c80895eff3f7a6e2dea9e1202ca20))
+* skip signup method selection when only email is enabled ([#338](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/338)) ([37cea72](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/37cea721b6e5385b8ef8fab0f87f52795ac247b6))
+* text message part inline buttons is not visible on mobile ([#334](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/334)) ([cb593cc](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/cb593cc73e0d390975ceca8485555672b9c3c6b9)), closes [#333](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/333)
+* use translation for user settings menu item ([#339](https://github.com/CryptoWizardTeam/ai-chatbot-2/issues/339)) ([8373c8c](https://github.com/CryptoWizardTeam/ai-chatbot-2/commit/8373c8c34ce1f00665377fecfd1c750e75525ade))
+
 ## [1.26.0](https://github.com/cgoinglove/better-chatbot/compare/v1.25.0...v1.26.0) (2025-11-07)
 
 
